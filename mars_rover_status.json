@@ -1,0 +1,623 @@
+{
+  "timestamp": "2026-12-12T09:31:10.959757Z",
+  "data": {
+    "schema": "xplore.rover_status.v2",
+    "overall_status": "nominal",
+    "health": [
+      {
+        "id": "data_freshness",
+        "label": "Downlink freshness",
+        "value": 1,
+        "unit": "sols behind",
+        "status": "nominal",
+        "source": "derived",
+        "detail": "Sols between today and the newest published data. Gaps are normal over weekends, holidays and solar conjunction.",
+        "sol": 2065
+      },
+      {
+        "id": "attitude",
+        "label": "Rover tilt",
+        "value": 7.6,
+        "unit": "deg",
+        "status": "nominal",
+        "source": "measured",
+        "detail": "roll -4.3 deg, pitch 6.3 deg at last waypoint",
+        "sol": 2063
+      },
+      {
+        "id": "mobility",
+        "label": "Distance, last 7 sols",
+        "value": 33.1,
+        "unit": "m",
+        "status": "info",
+        "source": "derived",
+        "detail": "1 drive sols in the last 30",
+        "sol": 2063
+      },
+      {
+        "id": "odometry",
+        "label": "Total odometry",
+        "value": 45.28,
+        "unit": "km",
+        "status": "info",
+        "source": "measured",
+        "detail": null,
+        "sol": 2063
+      },
+      {
+        "id": "thermal",
+        "label": "Air temperature (min)",
+        "value": -79.3,
+        "unit": "C",
+        "status": "nominal",
+        "source": "measured",
+        "detail": "max -24.7 C, pressure 778.9 Pa (MEDA)",
+        "sol": 1133
+      },
+      {
+        "id": "power",
+        "label": "MMRTG output (est.)",
+        "value": 90.6,
+        "unit": "W",
+        "status": "info",
+        "source": "modeled",
+        "detail": "2234 Wh per sol; 110 W at launch",
+        "sol": null
+      },
+      {
+        "id": "energy_margin",
+        "label": "Energy surplus (est.)",
+        "value": 755,
+        "unit": "Wh",
+        "status": "nominal",
+        "source": "modeled",
+        "detail": "after an assumed 60 W average housekeeping load",
+        "sol": null
+      },
+      {
+        "id": "wheels",
+        "label": "Wheel health (est.)",
+        "value": 38.5,
+        "unit": "%",
+        "status": "caution",
+        "source": "modeled",
+        "detail": "45.28 km driven, 1.359 % life per km (assumed 100 km wheel life)",
+        "sol": null
+      },
+      {
+        "id": "imaging",
+        "label": "Images, latest sol",
+        "value": 12,
+        "unit": "images",
+        "status": "nominal",
+        "source": "measured",
+        "detail": "SUPERCAM_RMI",
+        "sol": 2065
+      },
+      {
+        "id": "comms",
+        "label": "Sun-Earth-Mars angle",
+        "value": 108.0,
+        "unit": "deg",
+        "status": "nominal",
+        "source": "derived",
+        "detail": "one-way light time 8.64 min",
+        "sol": null
+      }
+    ],
+    "mission": {
+      "name": "Perseverance",
+      "status": "active",
+      "launch_utc": "2020-07-30T11:50:00Z",
+      "landing_utc": "2021-02-18T20:55:00Z",
+      "landing_site": "Jezero Crater",
+      "days_since_landing": 2122,
+      "latest_data_sol": 2065,
+      "total_photos": 553473,
+      "manifest_max_sol": 2024
+    },
+    "mars_clock": {
+      "mission_sol": 2066,
+      "msd": 54370.19,
+      "lmst": "09:43",
+      "ltst": "09:27",
+      "ltst_hours": 9.449,
+      "solar_longitude_deg": 34.67,
+      "mars_year": 39,
+      "season": "northern spring",
+      "is_daytime": true,
+      "source": "derived",
+      "method": "NASA GISS Mars24 algorithm"
+    },
+    "location": {
+      "sol": 2063,
+      "site": 93.0,
+      "drive": 254.0,
+      "lat": 18.43555123,
+      "lon": 77.23274829,
+      "elevation_m": -1938.332397,
+      "easting_m": 4342229.821,
+      "northing_m": 1092761.723,
+      "attitude": {
+        "roll_deg": -4.322617301,
+        "pitch_deg": 6.312218464,
+        "yaw_deg": -9.540565319,
+        "tilt_deg": 7.645484795
+      },
+      "source": "measured"
+    },
+    "mobility": {
+      "odometry_m": 45278.9,
+      "last_drive_sol": 2060,
+      "last_drive_m": 32.9,
+      "distance_7_sols_m": 33.1,
+      "distance_30_sols_m": 33.1,
+      "drive_sols_30": 1,
+      "mean_abs_tilt_recent_deg": 10.77,
+      "source": "measured"
+    },
+    "power": {
+      "mmrtg_output_w": 90.6,
+      "mmrtg_output_at_launch_w": 110.0,
+      "mmrtg_decline_per_year_pct": 3.0,
+      "years_since_launch": 6.37,
+      "energy_per_sol_wh": 2234,
+      "base_load_w_assumed": 60.0,
+      "energy_surplus_per_sol_wh": 755,
+      "battery_count": 2,
+      "battery_ah_each": 43.0,
+      "battery_capacity_wh_est": 2408,
+      "battery_soc_assumed_start_pct": 90.0,
+      "battery_reserve_pct": 40.0,
+      "source": "modeled",
+      "note": "NASA publishes ~110 W at launch, a few % decline per year and 2 x 43 Ah Li-ion batteries; decline rate, bus voltage and loads are assumptions. No live battery telemetry is public."
+    },
+    "wheels": {
+      "odometry_km": 45.28,
+      "wheel_health_est_pct": 38.5,
+      "wear_per_km_pct": 1.359,
+      "terrain_factor": 1.36,
+      "rated_life_km_assumed": 100.0,
+      "source": "modeled",
+      "note": "No public wheel telemetry. Health = 1 - odometry x wear/km, wear scaled by recent mean tilt as a terrain-roughness proxy, against an assumed wheel life."
+    },
+    "environment": {
+      "sol": 1133,
+      "terrestrial_date": "2024-04-27",
+      "min_temp_c": -79.3,
+      "max_temp_c": -24.7,
+      "min_ground_temp_c": null,
+      "max_ground_temp_c": null,
+      "pressure_pa": 778.9,
+      "uv_index": null,
+      "opacity": null,
+      "sunrise": "06:18:07",
+      "sunset": "17:13:51",
+      "ls": 244.106,
+      "season": "late autumn",
+      "source": "measured",
+      "instrument": "MEDA"
+    },
+    "instruments": {
+      "latest_sol": 2065,
+      "images_latest_sol": 12,
+      "instruments_latest_sol": {
+        "SUPERCAM_RMI": 12
+      },
+      "instruments_sample": {
+        "SHERLOC_WATSON": 20,
+        "FRONT_HAZCAM_RIGHT_A": 18,
+        "FRONT_HAZCAM_LEFT_A": 14,
+        "NAVCAM_LEFT": 13,
+        "NAVCAM_RIGHT": 13,
+        "SUPERCAM_RMI": 12,
+        "MCZ_LEFT": 10
+      },
+      "images_per_sol_sample": {
+        "2064": 88,
+        "2065": 12
+      },
+      "mast_pointing": {
+        "azimuth_deg": -15.15,
+        "elevation_deg": -52.97,
+        "instrument": "SUPERCAM_RMI",
+        "date_taken_utc": "2026-12-11T12:02:33.866",
+        "source": "measured"
+      },
+      "latest_image": {
+        "instrument": "SUPERCAM_RMI",
+        "date_taken_utc": "2026-12-11T12:02:33.866",
+        "title": "Mars Perseverance Sol 2065: SuperCam Camera",
+        "url": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02065/ids/edr/browse/scam/LRF_2065_0850261009_229EBY_N0930254SCAM02065_0100I6J01_800.jpg"
+      },
+      "source": "measured"
+    },
+    "comms": {
+      "earth_mars_distance_au": 1.0383,
+      "earth_mars_distance_million_km": 155.3,
+      "one_way_light_time_min": 8.64,
+      "sun_earth_mars_angle_deg": 108.0,
+      "solar_conjunction": false,
+      "source": "derived",
+      "method": "JPL Horizons positions from planet_update (barycentres; ~0.1 % distance error)"
+    },
+    "history": [
+      {
+        "sol": 2034,
+        "drive_m": null,
+        "elevation_m": null,
+        "odometry_km": null,
+        "tilt_deg": null,
+        "min_temp_c": null,
+        "max_temp_c": null,
+        "pressure_pa": null,
+        "images_sampled": null
+      },
+      {
+        "sol": 2035,
+        "drive_m": null,
+        "elevation_m": null,
+        "odometry_km": null,
+        "tilt_deg": null,
+        "min_temp_c": null,
+        "max_temp_c": null,
+        "pressure_pa": null,
+        "images_sampled": null
+      },
+      {
+        "sol": 2036,
+        "drive_m": null,
+        "elevation_m": null,
+        "odometry_km": null,
+        "tilt_deg": null,
+        "min_temp_c": null,
+        "max_temp_c": null,
+        "pressure_pa": null,
+        "images_sampled": null
+      },
+      {
+        "sol": 2037,
+        "drive_m": null,
+        "elevation_m": null,
+        "odometry_km": null,
+        "tilt_deg": null,
+        "min_temp_c": null,
+        "max_temp_c": null,
+        "pressure_pa": null,
+        "images_sampled": null
+      },
+      {
+        "sol": 2038,
+        "drive_m": null,
+        "elevation_m": null,
+        "odometry_km": null,
+        "tilt_deg": null,
+        "min_temp_c": null,
+        "max_temp_c": null,
+        "pressure_pa": null,
+        "images_sampled": null
+      },
+      {
+        "sol": 2039,
+        "drive_m": null,
+        "elevation_m": null,
+        "odometry_km": null,
+        "tilt_deg": null,
+        "min_temp_c": null,
+        "max_temp_c": null,
+        "pressure_pa": null,
+        "images_sampled": null
+      },
+      {
+        "sol": 2040,
+        "drive_m": null,
+        "elevation_m": null,
+        "odometry_km": null,
+        "tilt_deg": null,
+        "min_temp_c": null,
+        "max_temp_c": null,
+        "pressure_pa": null,
+        "images_sampled": null
+      },
+      {
+        "sol": 2041,
+        "drive_m": null,
+        "elevation_m": null,
+        "odometry_km": null,
+        "tilt_deg": null,
+        "min_temp_c": null,
+        "max_temp_c": null,
+        "pressure_pa": null,
+        "images_sampled": null
+      },
+      {
+        "sol": 2042,
+        "drive_m": null,
+        "elevation_m": null,
+        "odometry_km": null,
+        "tilt_deg": null,
+        "min_temp_c": null,
+        "max_temp_c": null,
+        "pressure_pa": null,
+        "images_sampled": null
+      },
+      {
+        "sol": 2043,
+        "drive_m": null,
+        "elevation_m": null,
+        "odometry_km": null,
+        "tilt_deg": null,
+        "min_temp_c": null,
+        "max_temp_c": null,
+        "pressure_pa": null,
+        "images_sampled": null
+      },
+      {
+        "sol": 2044,
+        "drive_m": null,
+        "elevation_m": null,
+        "odometry_km": null,
+        "tilt_deg": null,
+        "min_temp_c": null,
+        "max_temp_c": null,
+        "pressure_pa": null,
+        "images_sampled": null
+      },
+      {
+        "sol": 2045,
+        "drive_m": null,
+        "elevation_m": null,
+        "odometry_km": null,
+        "tilt_deg": null,
+        "min_temp_c": null,
+        "max_temp_c": null,
+        "pressure_pa": null,
+        "images_sampled": null
+      },
+      {
+        "sol": 2046,
+        "drive_m": null,
+        "elevation_m": null,
+        "odometry_km": null,
+        "tilt_deg": null,
+        "min_temp_c": null,
+        "max_temp_c": null,
+        "pressure_pa": null,
+        "images_sampled": null
+      },
+      {
+        "sol": 2047,
+        "drive_m": null,
+        "elevation_m": null,
+        "odometry_km": null,
+        "tilt_deg": null,
+        "min_temp_c": null,
+        "max_temp_c": null,
+        "pressure_pa": null,
+        "images_sampled": null
+      },
+      {
+        "sol": 2048,
+        "drive_m": null,
+        "elevation_m": null,
+        "odometry_km": null,
+        "tilt_deg": null,
+        "min_temp_c": null,
+        "max_temp_c": null,
+        "pressure_pa": null,
+        "images_sampled": null
+      },
+      {
+        "sol": 2049,
+        "drive_m": null,
+        "elevation_m": null,
+        "odometry_km": null,
+        "tilt_deg": null,
+        "min_temp_c": null,
+        "max_temp_c": null,
+        "pressure_pa": null,
+        "images_sampled": null
+      },
+      {
+        "sol": 2050,
+        "drive_m": null,
+        "elevation_m": null,
+        "odometry_km": null,
+        "tilt_deg": null,
+        "min_temp_c": null,
+        "max_temp_c": null,
+        "pressure_pa": null,
+        "images_sampled": null
+      },
+      {
+        "sol": 2051,
+        "drive_m": null,
+        "elevation_m": null,
+        "odometry_km": null,
+        "tilt_deg": null,
+        "min_temp_c": null,
+        "max_temp_c": null,
+        "pressure_pa": null,
+        "images_sampled": null
+      },
+      {
+        "sol": 2052,
+        "drive_m": null,
+        "elevation_m": null,
+        "odometry_km": null,
+        "tilt_deg": null,
+        "min_temp_c": null,
+        "max_temp_c": null,
+        "pressure_pa": null,
+        "images_sampled": null
+      },
+      {
+        "sol": 2053,
+        "drive_m": null,
+        "elevation_m": null,
+        "odometry_km": null,
+        "tilt_deg": null,
+        "min_temp_c": null,
+        "max_temp_c": null,
+        "pressure_pa": null,
+        "images_sampled": null
+      },
+      {
+        "sol": 2054,
+        "drive_m": null,
+        "elevation_m": null,
+        "odometry_km": null,
+        "tilt_deg": null,
+        "min_temp_c": null,
+        "max_temp_c": null,
+        "pressure_pa": null,
+        "images_sampled": null
+      },
+      {
+        "sol": 2055,
+        "drive_m": null,
+        "elevation_m": null,
+        "odometry_km": null,
+        "tilt_deg": null,
+        "min_temp_c": null,
+        "max_temp_c": null,
+        "pressure_pa": null,
+        "images_sampled": null
+      },
+      {
+        "sol": 2056,
+        "drive_m": null,
+        "elevation_m": null,
+        "odometry_km": null,
+        "tilt_deg": null,
+        "min_temp_c": null,
+        "max_temp_c": null,
+        "pressure_pa": null,
+        "images_sampled": null
+      },
+      {
+        "sol": 2057,
+        "drive_m": null,
+        "elevation_m": null,
+        "odometry_km": null,
+        "tilt_deg": null,
+        "min_temp_c": null,
+        "max_temp_c": null,
+        "pressure_pa": null,
+        "images_sampled": null
+      },
+      {
+        "sol": 2058,
+        "drive_m": null,
+        "elevation_m": null,
+        "odometry_km": null,
+        "tilt_deg": null,
+        "min_temp_c": null,
+        "max_temp_c": null,
+        "pressure_pa": null,
+        "images_sampled": null
+      },
+      {
+        "sol": 2059,
+        "drive_m": null,
+        "elevation_m": null,
+        "odometry_km": null,
+        "tilt_deg": null,
+        "min_temp_c": null,
+        "max_temp_c": null,
+        "pressure_pa": null,
+        "images_sampled": null
+      },
+      {
+        "sol": 2060,
+        "drive_m": 32.9,
+        "elevation_m": -1938.332397,
+        "odometry_km": 45.279,
+        "tilt_deg": 7.95924052,
+        "min_temp_c": null,
+        "max_temp_c": null,
+        "pressure_pa": null,
+        "images_sampled": null
+      },
+      {
+        "sol": 2061,
+        "drive_m": 0.0,
+        "elevation_m": null,
+        "odometry_km": null,
+        "tilt_deg": null,
+        "min_temp_c": null,
+        "max_temp_c": null,
+        "pressure_pa": null,
+        "images_sampled": null
+      },
+      {
+        "sol": 2062,
+        "drive_m": 0.0,
+        "elevation_m": null,
+        "odometry_km": null,
+        "tilt_deg": null,
+        "min_temp_c": null,
+        "max_temp_c": null,
+        "pressure_pa": null,
+        "images_sampled": null
+      },
+      {
+        "sol": 2063,
+        "drive_m": 0.2,
+        "elevation_m": -1938.332397,
+        "odometry_km": 45.279,
+        "tilt_deg": 7.645484795,
+        "min_temp_c": null,
+        "max_temp_c": null,
+        "pressure_pa": null,
+        "images_sampled": null
+      }
+    ],
+    "planner_inputs": {
+      "sol": 2066,
+      "rtg_power_w": 90.6,
+      "base_load_w": 60.0,
+      "battery_capacity_wh": 2408,
+      "battery_soc_start": 0.9,
+      "battery_soc_min": 0.4,
+      "wheel_health": 0.385,
+      "wheel_wear_per_km": 0.01359,
+      "drive_hours_per_sol": 4.0,
+      "min_air_temp_c": -79.3
+    },
+    "data_quality": {
+      "waypoints": {
+        "ok": true,
+        "fetched_utc": "2026-12-12T09:31:10.959757Z",
+        "stale": false
+      },
+      "raw_images": {
+        "ok": true,
+        "fetched_utc": "2026-12-12T09:31:10.959757Z",
+        "stale": false
+      },
+      "meda_weather": {
+        "ok": true,
+        "fetched_utc": "2026-12-12T09:31:10.959757Z",
+        "stale": false
+      },
+      "photo_manifest": {
+        "ok": true,
+        "fetched_utc": "2026-12-12T09:31:10.959757Z",
+        "stale": false
+      },
+      "earth_mars_geometry": {
+        "ok": true,
+        "fetched_utc": "2026-12-12T09:31:10.959757Z",
+        "stale": false
+      }
+    },
+    "name": "Perseverance",
+    "status": "active",
+    "landing_date": "2021-02-18",
+    "launch_date": "2020-07-30",
+    "max_sol": 2024,
+    "max_date": "2026-10-30",
+    "total_photos": 553473
+  }
+}
